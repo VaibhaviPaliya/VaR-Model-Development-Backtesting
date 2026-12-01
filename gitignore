@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# datasets are not committed - download from Kaggle (see README)
+nifty50-stock-market-data/
+*.csv
+!sample_outputs/*.csv
+# generated outputs
+var_outputs/
